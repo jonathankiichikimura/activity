@@ -1,0 +1,16 @@
+.container {
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+.container-links {
+  display: flex;
+  width: 336px;
+  justify-content: space-between;
+}
+
+.container-links a {
+  display: inline-block;
+  color: black;
+  text-decoration: none;
+}

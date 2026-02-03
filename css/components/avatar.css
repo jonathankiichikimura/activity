@@ -1,0 +1,8 @@
+/* Your avatar CSS code here */
+.avatar {
+  margin: 5px 24px;
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 50%;
+}

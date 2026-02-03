@@ -1,0 +1,25 @@
+/* Your tabs CSS code here */
+.tabs {
+  display: flex;
+  width: 336px;
+  justify-content: space-between;
+}
+
+.tabs-selected {
+  display: inline-block;
+  color: black;
+  text-underline-offset: 10px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.tabs-unselected {
+  opacity: 0.8;
+  display: inline-block;
+  color: grey;
+  text-decoration: none;
+}
+
+.tabs-unselected:hover {
+  opacity: 1;
+}
